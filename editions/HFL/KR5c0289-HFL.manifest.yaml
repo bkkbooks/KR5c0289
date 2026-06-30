@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR5c0289/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5c0289/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大洞鍊真寶經九還金丹妙訣
+  date: '2015-08-29 00:55:36.947546'
+  source:
+    repository: kanripo
+    path: KR5c0289
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0289_000-HFL.yaml, hash: 'sha256:0e1eb584acfaaa72657416cb0a733ec68cd67bf574801e1a3fc2f8de09f2e2df'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0289_000-HFL.markers.yaml, hash: 'sha256:fb94ba04077740c6d1984eab64c1089a9be192ebd42ee5a12f15987867de3d29'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0289_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 5350
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:9cfa5a65cbf1a5fddd60f092375bb54c43939bfa3bf29399ec18f089bd2dd0a0
